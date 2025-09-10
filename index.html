@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Shop</title>
+</head>
+<body>
+          <header>
+            <div class="logo">⌚Modern Watch Shop</div>
+                <div class="menu-toggle" id="menu-toggle">☰</div>
+
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        
+              <input type="text" id="search-bar" placeholder="🔍 Search watches...">
+                               <div id="cart-count" style="cursor: pointer;">🛒Cart (0)</div>
+  
+          </header>
+<div id="cart-container">
+  <ul id="cart-list"></ul>
+<p><strong>Total:</strong> $<span id="total">0</span></p>
+</div>
+           <section id="home">
+               <div class="hero">
+                   <h1>Welcome to the Watch Shop</h1>
+                   <p>Your one-stop shop for luxury watches</p>
+                   <a href="#products" class="btn">Shop Now</a>
+               </div>
+           </section>
+
+           <section id="products">
+            <h1>Products</h1>
+              
+               <div class="items">
+                
+                     <div class="item">
+                          <img src="images/watch1.jpg" alt="Watch 1">
+                          <h3>Classic Watch</h3>
+                          <p>$199.99</p>
+                          <button class="add-to-cart" data-price="199.99">Add to Cart</button>
+                     </div>
+                     <div class="item">
+                          <img src="images/watch2.jpg" alt="Watch 2">
+                          <h3>Sport Watch</h3>
+                          <p>$249.99</p>
+                          <button class="add-to-cart" data-price="249.99">Add to Cart</button>
+                     </div>
+                     <div class="item">
+                          <img src="images/watch3.jpg" alt="Watch 3">
+                          <h3>Luxury Watch</h3>
+                          <p>$499.99</p>
+                          <button class="add-to-cart" data-price="499.99">Add to Cart</button>
+                     </div>
+                     <div class="item">
+                            <img src="images/watch4.jpg" alt="Watch 4">
+                            <h3>Digital Watch</h3>
+                            <p>$149.99</p>
+                            <button class="add-to-cart" data-price="149.99">Add to Cart</button>
+                     </div>
+
+               </div>
+           </section>
+
+           <section id="about">
+  <div class="about-content">
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>At Timeless Watches, we believe a watch is more than just timekeeping — 
+         it's a statement of style, precision, and personality.</p>
+      <p>We are committed to delivering:</p>
+      <ul>
+       <li>✔ Premium quality</li>
+        <li>✔ Affordable luxury</li>
+        <li>✔ 100% customer satisfaction</li>
+      </ul>
+      <button><a href="#products">Shop Now</a></button>
+    </div>
+    <div class="about-img">
+      <img src="images/wbg2.jpg" alt="Luxury Watch">
+    </div>
+  </div>
+</section>
+
+           <section id="contact">
+                <h1>Contact Us</h1>
+                <p>If you have any questions or inquiries, feel free to reach out to us!</p>
+                 
+                <form>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                    </form>
+           </section>
+
+              <footer>
+                 <p>&copy; 2025 Modern Watch Shop. All rights reserved.</p>
+                 </footer>
+                 <script src="script.js"></script>
+</body>
+</html>
